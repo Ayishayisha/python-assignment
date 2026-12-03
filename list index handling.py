@@ -1,8 +1,8 @@
-students = ["juvai,raya,isha,afshee,afi"]
+students = ["juvai", "raya", "isha", "afshee", "afi"]
 try:
-   index = int(input("enter index number(0-4):"))
-   print("student name:",student[index])
-except indexerror:
-   print("error:invalid index")
-except valueerror
-   print("error:please enter a valid number")
+    index = int(input("Enter index number (0-4): "))
+    print("Student name:", students[index])
+except IndexError:
+    print("Error: Invalid index!")
+except ValueError:
+    print("Error: Please enter a valid number!")
