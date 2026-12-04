@@ -1,12 +1,12 @@
 import threading
-def singing():
-    print("I am singing")
-def typing():
-    print("I am typing")
+def studying():
+    print("I am studying")
+def exercising():
+    print("I am exercising")
 def playing():
     print("I am playing")
-t1 = threading.Thread(target=singing)
-t2 = threading.Thread(target=typing)
+t1 = threading.Thread(target=studying)
+t2 = threading.Thread(target=exercising)
 t3 = threading.Thread(target=playing)
 t1.start()
 t2.start()
