@@ -1,0 +1,8 @@
+import numpy as np
+sales = np.array([1200, 1500, 1800, 1100, 2000, 2500,1700 ])
+print("total sales:", np.sum(sales))
+print("average sales:", np.mean(sales))
+print("maximum sales:", np.max(sales))
+print("minimum sales:", np.min(sales))
+print("median sales:", np.median(sales))
+print("standard deviation:",np.std(sales))
