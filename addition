@@ -1,0 +1,6 @@
+import numpy as np
+arr = np.array([10, 20, 30, 40, 50,60 ,70,80])
+print("first three:",arr[:3])
+print("last three:",arr[-3:])
+print("index 2 to 5:",arr[2:6])
+print("even index positions:",arr[::2])
